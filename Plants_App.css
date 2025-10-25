@@ -1,0 +1,65 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #e9f5e1;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  background: #336633;
+  color: white;
+  padding: 1rem 2rem;
+}
+
+nav button {
+  margin-left: 1rem;
+  background: #558c52;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+nav button:hover { background: #66a46b; }
+
+.hero {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: #cfe8cf;
+}
+
+.shop {
+  text-align: center;
+  padding: 2rem;
+}
+
+.product-list {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  width: 200px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.cart {
+  background: #fff9cc;
+  padding: 1rem;
+  text-align: center;
+}
+
+.footer {
+  background: #2b472b;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
